@@ -12,6 +12,7 @@ export default function App() {
     <Routes>
       {/* ROOT REDIRECT */}
      <Route path="/final-expense-insurance" element={<FinalExpenseLanding />} />
+      <Route path="/" element={<FinalExpenseLanding />} />
 <Route path="/mortgage-protection-insurance" element={<MortgageProtectionLanding />} />
 <Route path="/es/seguro-de-gastos-finales" element={<FinalExpenseSpanish />} />
 <Route path="/es/proteccion-hipotecaria" element={<MortgageProtectionSpanish />} />
